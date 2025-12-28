@@ -1,0 +1,98 @@
+Problem,Keywords_Basic,Keywords_Advanced,Solution_Customer,Solution_Workshop,Solution_Service,Faced_In
+Door is not opening / closing properly,"door stuck, door jam, door not opening, door tight, Door opening while driving, body rattling, ","door latch issue, lock alignment problem, actuator malfunctioning, Panel resonance, structural vibration","Wash the door lock area with clean water
+
+Apply lubricant (oil/WD-40)
+
+Open and close the door slowly a few times",visit a nearby mechanic,,"Agriculture, offroad , military "
+"Seat is hard, shaking, causes back pain.","seat uncomfortable, back pain, seat sinking, seat loose, seat stuck, ","seat vibration issue, poor ergonomics","Adjust seat, Reduce speed on rough terrain,Take breaks",,contact company service,"Agriculture, offroad , military "
+Battery finishes earlier than expected.,battery draining fast,"high current draw, SOC mismatch",Avoid continuous full throttle,,contact company service,"Agriculture, offroad, Recreational"
+Battery and charging issues,"charging slow, low range, charger trips, charger not working, battery heating, battery warning,  ","Cv-cc transition, high c-rated discharge, BMS thermal protection, BMS overcurrent cut-off, charger tappering, ",,,,"Agriculture, offroad, Recreational"
+Charging pauses or slows down.,"charging stopped, charging slow",charge derating,Allow battery to cool,,contact company service,"Agriculture, offroad, Recreational"
+"Jerky movement, poor pickup.","no pickup, jerky movement","CVT slipping, belt wear",,Visit a nearby mechanic,,"Agriculture, offroad, Recreational"
+Wiring noise/ loose panels,"Interior rattle, interior noise",Harness clip fatigue,,Visit a nearby mechanic,contact company service,"Agriculture, off-road, military, recreational"
+"Vehicle slows down suddenly, weak pulling.","vehicle slow, no power", power limiting,"Stop and allow cooling, reduce load",,contact company service,"Agriculture, offroad , military "
+Dashboard flickers,"screen blink, display issue",CAN disturbance,,,contact company service,
+Brakes feel weak or noisy.,"brakes weak, brake noise","brake fade, friction loss","Drive slowly and apply light braking,Clean mud from wheels",visit a nearby mechanic,contact company service,"Agriculture, offroad , military "
+Vehicle hits hard on small bumps,"vehicle shaking,too much jerking,uncomfortable ride,vehicle jumping,rough ride,hits hard on bumps,goods bouncing,body shaking","suspension problem,ride quality issue,shock problem,suspension bottoming,damping issue,harsh suspension","Drive slower on rough or uneven roads,Avoid carrying more load than recommended",Visit a nearby mechanic for inspection,Contact company service for comfort or suspension upgrade options,"Agriculture, offroad, Recreational"
+Vehicle ,,,,,,
+Warning light on dashboard.,"warning light, error showing",CAN error,Stop safely and restart,,contact company service,"Agriculture, offroad , military "
+"Vehicle stopped suddenly,It slowed down by itself","vehicle stopped, not moving, very slow","auto slowdown,protection mode","Stop safely,Switch OFF vehicle,Wait a few minutes and restart",,contact company service immediately,"Agriculture, offroad , military "
+Vehicle stopped suddenly,"vehicle stopped suddenly, power went off, everything dead","BMS cutoff, HV shutdown, battery protection",,,Stop using the vehicle immediately. This is a safety-related power issue. Please contact company service,"Agriculture, offroad , military "
+Motor not responding to throttle,"vehicle not moving, throttle not working","motor no response, controller inhibit",,,"This is a critical drive issue,Please contact company service immediately"," offroad , military "
+Motor sound present but vehicle not moving,"sound coming but no movement, not pulling","CVT slip, belt failure",,Please visit a nearby mechanic for CVT inspection,Contact company service if damage is confirmed.”,"Agriculture,offroad"
+Motor overheating,"motor overheating, hot","continuous torque saturation, thermal limit",reduce load,,,"agriculture, off-road"
+Poor pickup / slipping feeling,"weak pickup, slow acceleration","CVT inefficiency, belt wear",,A CVT inspection at a local workshop is recommended,,"Agriculture,Recreational "
+Brakes not stopping properly,"brake not working, brake failed","hydraulic failure, brake pressure loss",,,Do not drive the vehicle. This is a safety issue. Contact company service immediately.,"Agriculture,Recreational,military,offroad"
+Vehicle tilts or leans when loaded,"vehicle leaning, imbalance when loaded","suspension sag, uneven load distribution",,Load distribution and suspension should be checked by a mechanic,,Agriculture
+Rough ride / excessive jerking,"too much shaking, uncomfortable ride","harsh suspension, damping issue",Reduce speed and load.,"If discomfort continues, visit a mechanic",contact company service for comfort options,"Agriculture,Recreational,military,offroad"
+Vehicle not turning ON,"vehicle not starting, no power","electrical system fault, controller fault, interlock issue, LV system issue",,,"For safety reasons, please do not try repeated attempts. Contact company service immediately for inspection.","Agriculture, Off-road utility, Military, Recreational"
+Jerky acceleration at low speed,"jerky, uneven pickup",CVT ratio hunting,,,contact company service for comfort options,recreational
+Vibration at speed,"shaking, vibration","shaft imbalance, CV joint wear",,shaft balance,,"Agriculture, offroad , military, recreational"
+Noise from drivetrain ,"rear noise, grinding",differential gear pitting,,,differential repair,military
+CVT performance decreases after water crossing,CVT damaged,moisture ingress in CVT housing,,,housing redesign,Off road
+Vehicle pulls to one side while braking,Vehicle pulling,caliper force imbalance,,caliper service,,"agriculture, military, off road, recreational"
+steering vibration while braking,brake vibration,disc run-out,,,Disc replacement,Military
+Ride feels hard without load,"hard ride, stiff suspension",high spring rate unloaded,,,contact company service,recreational
+suspension bottoms out on bumps,"suspension hit, bottoming",insufficient bump travel,,,suspension redesign,off-road
+steering becomes heavy in mud,steering hard,increased rolling resistance,clean wheels,,,agriculture
+steering feels loose,steering play,ball joint/ tie-rod wear,,joint replacement,,off-road
+Oil leak from the shock absorber,shock leak,damper seal failure,,,shock replacement,military
+wiper (if fitted) not working properly,"wiper not working, streaking","motorwear, linkage misalignment",clean blade,motor replacement,,"off-road, recreational"
+mirrors vibrate or become loose,"mirror shaking, mirror loose","mount fatigue, fastener loosening",tighten mirror,replace mount,,"Agriculture, offroad , military, recreational"
+"Charger connected,charging not started","charger connected but not charging, charging not starting","charging system communication issue, charging inhibit",,,contact company service,"Agriculture, offroad , military, recreational"
+Charging stops midway,"charging stopped suddenly, charging cut off","charging interruption, protection trigger",,,contact company service,"Agriculture, offroad , military, recreational"
+Battery heats during charging,"battery getting hot while charging, heat during charging",thermal rise during charge,,,contact company service,"Agriculture, offroad , military, recreational"
+Speed not showing correctly,"speed not showing, speed wrong",speed signal error,,visit a nearby mechanic,contact company service,"military, recreational"
+Mode selector not changing modes,"mode not changing, drive mode stuck",mode selection signal issue,,,contact company service,"Agriculture, offroad , military, recreational"
+Smell during heavy load,"burning smell, smell while climbing",thermal stress under load,"stop, cool down",visit a nearby mechanic,contact company service,"Agriculture, offroadl"
+Power cut under load,"power goes off while pulling, cuts on load",load protection activation,,,contact company service,"Agriculture, offroad , military"
+Brake overheating smell,burning smell from brakes,brake thermal overload,stop & cool,visit a nearby mechanic,,"offroad,recreational"
+Headlight dim or flicker,"light dim, headlight flicker","voltage sag, grounding issue",,visit a nearby mechanic,contact company service,"Agriculture, offroad , military, recreational"
+Horn not working intermittenly,horn not working,relay contact wear,,,,
+Reduced braking downhill,"brakes weak on slope, brake not holding downhill",brake fade,,visit a nearby mechanic,,"offroad,recreational"
+Parking brake ineffective,"handbrake not holding, vehicle rolling",parking brake inefficiency,,visit a nearby mechanic,,"Agriculture, offroad , military, recreational"
+Fuse blows repeatedly,fuse blown,"short circuit, overload",,visit a nearby mechanic,contact company service,"Agriculture, offroad , military, recreational"
+Vehicle struggles on incline,"not climbing, weak on slope",torque limitation,load & speed guidance,,,"Agriculture, offroad"
+Limp mode activates frequently,"limp mode, limited speed",repeated fault threshold,,,,
+Performance drop with load,"slow with load, power low when loaded",performance derating,Reduce load,,,Agriculture
+clunk sound when changing direction,clunk noise,backlash increase,,visit a nearby mechanic,,"Agriculture, offroad , military, recreational"
+Tyre slipping,"tyre slipping, no grip",traction loss,driving technique,visit a nearby mechanic,,"Agriculture, offroad"
+Hub noise,"noise from wheel, humming sound",hub issue,,visit a nearby mechanic,,"Agriculture, offroad , military, recreational"
+Bearing noise,"grinding noise, wheel noise",bearing wear,,visit a nearby mechanic,,"Agriculture, offroad , military, recreational"
+Mounting bolts loosening,bolt loose,Vibration induced loosening,periodic tightening,thread locking,contact company service,off-road
+Overheating hub,"wheel very hot, heat near wheel",hub overheating,,visit a nearby mechanic,,"Agriculture, offroad"
+Wheel wobble,"wheel shaking, wobbling",wheel alignment / balance issue,,visit a nearby mechanic,,"offroad,recreational"
+"chassis crack (rare, severe use)",crack seen,fatigue crack initiation,stop usage,,,military
+Delayed steering response,"steering delay, slow turning",steering response issue,,visit a nearby mechanic,,"Agriculture, offroad , military, recreational"
+suspension squeaking ,squeak noise,bushing dry friction,Lubrication,visit a nearby mechanic,,agriculture
+Steering lock problem,"steering not locking, steering stuck",steering lock malfunction,,,contact company service,"Agriculture, offroad , military, recreational"
+Uneven ride height,"one side lower, vehicle leaning",suspension height imbalance,,visit a nearby mechanic,,"Agriculture, offroad"
+Shock overheating,"suspension hot, shaking increases",shock thermal stress,Allow the vehicle to cool down,visit a nearby mechanic,,"offroad,recreational"
+Body rattling,"body noise, rattling sound",body vibration,,visit a nearby mechanic,,"Agriculture, offroad , military, recreational"
+radio or intercom signal drops while vehicle moving,"radio issue, signal lost, comms not clear, noise in radio","EMI coupling, emissions, radiated interference, grounding loop",Re-route portable radios,visit a nearby mechanic,contact company service,military
+Panel vibration,"Panel shaking,vibration noise",panel resonance,,visit a nearby mechanic,,"Agriculture, offroad , military, recreational"
+commucation system not turned on,communication system not turns on,communication integration fault,,Visit Field workshop,contact company servive,military
+communication disturbed during acceleration,"signal breaks on throttle, noise when accelerating","inverter switching noise, PWM harmonics, EMC non-compliance",maintain steady throttle,,contact company servive,military
+GPS position is inaccurate or jumps,"GPS error, wrong location","multipath interference, antenna shadowing",reposition antenna,,,military
+encrypted comm unit resets,"comm reset, system reboot","voltage sag, transient drop",Avoid peak loads,,,military
+logged data time mismatch,"data missing, log not saved","memory buffer overflow, logger crash",restart logging,,,military
+storage fills quickly,"Memory full, no space","RTC drift, GPS sync loss",manual sync,,contact company servive,military
+no data during silent mode,no logs in silent,low-power logging disabled,,,,military
+sudden loss of traction when terrain changes,"skid, slip, loss of grip",traction change,reduce speed,,,military
+vehicle nose dives on sudden descent,front dips,load transfer application,use low speed,,,military
+reduced stability at speed,unstable feeling,"yaw instability, CG shift",reduce speed,,,military 
+weapon mount vibration affects aim,aim shaking,vibration transmission,reduce speeding,,,military
+Overheating with armor kits,heat warning,"airflow restriction, thermal bottleneck",pause operation,,,military
+audible inverter noise during silent operation,whinning sound,acoustic signature leakage,avoid high torque,,,military
+Night Mode / Low-Light Mode Not Activating Properly,Screen is too bright at night,Night mode activation failure,,,Contact company service,Military
+audible alerts not heard in combat noise,No warning sound heard,alert audibility masking,,,Contact company service,Military
+performance drop at very ambient temperature,"vehicle weak in heat, slow in summer, heat issue","ambient thermal derating, inverter temperature limit","drive slower, take breaks",,Contact company service,"Agriculture, offroad , military, recreational"
+Multiple alerts appear at once during stress.,Too many warning confusion,"alert overload,cognitive saturation",,,Contact company service,Military
+Excessive cabin vibration during long patrols,vehicle shaking too much ,vibration isolation inefficiency,,Visit Field workshop,,Military
+Vehicle limits power unexpectedly,vehicle suddenly slow,power derating under load ,,,Contact company service,military
+Cabin heat buildup during desert patrols,Too hot inside the cabin,Thermal dissipation limitation,,,Contact company service,military
+incorrect driving mode selection,"wrong mode, vehicle slow","mode mismatch, torque limit active",,,,"agriculture, military"
+improper load distribution,"vehicle tilting, unstable","CG shift, asymmetric load",rebalance load,,,"agriculture, military"
+software lag after long uptime,"screen  slow, system lag","memory leak, task overload",restart vehicle,,,"Agriculture, offroad , military, recreational"
+false fault triggers,"false warning, random alert","sensor noise, threshold sensitivity",ignore if transient,,Contact company service,off-road
+emergency shutoff misunderstood,switch confusion,emergency isolation logic,learn usage,,Contact company service,"Agriculture, offroad , military, recreational"

@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+voyageai
+pandas
+numpy
+scikit-learn
+openpyxl
+openai

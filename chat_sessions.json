@@ -1,0 +1,78 @@
+[
+  {
+    "id": "d56f4ab8-225e-414f-a5a0-dcb8cb0002d1",
+    "title": "Hello Vehicle hits hard on small bump",
+    "created_at": "2025-12-28T15:16:27.954683",
+    "last_updated": "2025-12-28T15:17:50.414742",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Hello Vehicle hits hard on small bump",
+        "timestamp": "2025-12-28T15:16:27.954683"
+      },
+      {
+        "role": "bot",
+        "data": {
+          "matched_issue": "Vehicle hits hard on small bumps",
+          "confidence": 0.8073679295528473,
+          "customer_action": "Drive slower on rough or uneven roads,Avoid carrying more load than recommended",
+          "workshop_action": "Visit a nearby mechanic for inspection",
+          "response_text": "Found a match for: Vehicle hits hard on small bumps",
+          "session_id": "d56f4ab8-225e-414f-a5a0-dcb8cb0002d1"
+        },
+        "timestamp": "2025-12-28T15:16:27.954683"
+      },
+      {
+        "role": "user",
+        "content": "vehicle slow dowm suddenly , weak pulling",
+        "timestamp": "2025-12-28T15:16:58.517824"
+      },
+      {
+        "role": "bot",
+        "data": {
+          "matched_issue": "Vehicle slows down suddenly, weak pulling.",
+          "confidence": 0.9010907564742047,
+          "customer_action": "Stop and allow cooling, reduce load",
+          "workshop_action": "nan",
+          "response_text": "Found a match for: Vehicle slows down suddenly, weak pulling.",
+          "session_id": "d56f4ab8-225e-414f-a5a0-dcb8cb0002d1"
+        },
+        "timestamp": "2025-12-28T15:16:58.518328"
+      },
+      {
+        "role": "user",
+        "content": "seat is hard and saking what to do?",
+        "timestamp": "2025-12-28T15:17:32.296824"
+      },
+      {
+        "role": "bot",
+        "data": {
+          "matched_issue": "Seat is hard, shaking, causes back pain.",
+          "confidence": 0.7904661383700364,
+          "customer_action": "Adjust seat, Reduce speed on rough terrain,Take breaks",
+          "workshop_action": "nan",
+          "response_text": "Found a match for: Seat is hard, shaking, causes back pain.",
+          "session_id": "d56f4ab8-225e-414f-a5a0-dcb8cb0002d1"
+        },
+        "timestamp": "2025-12-28T15:17:32.296824"
+      },
+      {
+        "role": "user",
+        "content": "Battery life time is short",
+        "timestamp": "2025-12-28T15:17:50.413737"
+      },
+      {
+        "role": "bot",
+        "data": {
+          "matched_issue": "Battery finishes earlier than expected.",
+          "confidence": 0.8163078638205936,
+          "customer_action": "Avoid continuous full throttle",
+          "workshop_action": "nan",
+          "response_text": "Found a match for: Battery finishes earlier than expected.",
+          "session_id": "d56f4ab8-225e-414f-a5a0-dcb8cb0002d1"
+        },
+        "timestamp": "2025-12-28T15:17:50.414742"
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "2025-12-28T15:12:17.677050",
+    "timestamp": "2025-12-28 15:12",
+    "user_query": "Dashboard flickers",
+    "bot_response": {
+      "matched_issue": "Dashboard flickers",
+      "confidence": 0.8381523020320629,
+      "customer_action": "nan",
+      "workshop_action": "nan",
+      "response_text": "Found a match for: Dashboard flickers"
+    }
+  },
+  {
+    "id": "2025-12-28T15:12:00.596821",
+    "timestamp": "2025-12-28 15:12",
+    "user_query": "so what is happening",
+    "bot_response": {
+      "matched_issue": "storage fills quickly",
+      "confidence": 0.7083101374191152,
+      "customer_action": "manual sync",
+      "workshop_action": "nan",
+      "response_text": "Found a match for: storage fills quickly"
+    }
+  },
+  {
+    "id": "2025-12-28T15:11:19.163681",
+    "timestamp": "2025-12-28 15:11",
+    "user_query": "emergency shutdown misunderstood",
+    "bot_response": {
+      "matched_issue": "emergency shutoff misunderstood",
+      "confidence": 0.8164693847176332,
+      "customer_action": "learn usage",
+      "workshop_action": "nan",
+      "response_text": "Found a match for: emergency shutoff misunderstood"
+    }
+  },
+  {
+    "id": "2025-12-28T15:10:38.253226",
+    "timestamp": "2025-12-28 15:10",
+    "user_query": "logged data time mismatch",
+    "bot_response": {
+      "matched_issue": "logged data time mismatch",
+      "confidence": 0.9007083974936525,
+      "customer_action": "restart logging",
+      "workshop_action": "nan",
+      "response_text": "Found a match for: logged data time mismatch"
+    }
+  }
+]
